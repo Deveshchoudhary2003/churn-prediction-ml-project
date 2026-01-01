@@ -1,3 +1,6 @@
-churn/
-venv/
 __pycache__/
+.vscode/
+node_modules/
+.env
+*.pkl
+churn/
